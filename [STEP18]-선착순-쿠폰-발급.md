@@ -115,7 +115,7 @@ class CouponKafkaIntegrationTest {
 
 ## 🔄 비교: 기존 방식 vs 개선 방식
 
-![구조도](/path/to/your/wiki/image.png) <!-- 이미지 링크는 GitHub에 업로드 후 상대경로 삽입 -->
+![image](https://github.com/user-attachments/assets/7a464ab9-889c-409c-853b-a197c8cab61d)
 
 | 항목 | 기존 (Redis 단독 처리) | 개선 (Kafka 메시지 처리) |
 |------|-------------------------|----------------------------|
@@ -124,6 +124,9 @@ class CouponKafkaIntegrationTest {
 | 구조 확장성 | 낮음 | 높음 (비동기 처리 및 분산 가능) |
 | 장애 대응 | 복구 로직 직접 구현 필요 | Kafka 재시도 / DLQ 확장 가능 |
 | 테스트 구성 | Redis 단위 테스트 | Kafka 통합 테스트 가능 |
+
+![image](https://github.com/user-attachments/assets/feb1ea6f-aa3f-426e-bb22-ef18ff5e0bb2)
+
 
 ---
 
