@@ -83,6 +83,8 @@ public boolean issueCoupon(Long userId, Long couponId) {
 public void consume(CouponEvent.IssueCoupon event) {
     if (couponApplyRepository.issueCoupon(event.userId(), event.couponId())) {
         issuedCouponRepository.save(new IssuedCoupon(event.userId(), event.couponId()));
+
+        ack.acknowledge();
     } else {
         log.warn("쿠폰 발급 실패 - userId: {}", event.userId());
     }
