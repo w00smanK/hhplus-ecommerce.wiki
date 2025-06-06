@@ -135,6 +135,7 @@ export default function () {
 - **sleep 사용**: 과도한 트래픽 방지 목적
 
 ---
+![랭킹](https://github.com/user-attachments/assets/f789156a-ed09-4955-a591-4867a8789897)
 
 ## ✅ 주요 성능 지표
 
